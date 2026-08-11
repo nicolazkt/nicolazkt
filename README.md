@@ -1,16 +1,37 @@
-## Hi there 👋
+Nicolas Lima
+Software Developer • Data & Automation
 
-<!--
-**nicolazkt/nicolazkt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building useful software for real-world problems.
 
-Here are some ideas to get you started:
+────────────────────────────────────────
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ABOUT
+Software Engineering • QA • Data
+Fortaleza, Brazil
+
+STACK
+TypeScript   Next.js   React   Node.js
+PostgreSQL   Prisma    Python  Power BI
+Git          Docker    Cloudflare
+
+────────────────────────────────────────
+
+FEATURED PROJECTS
+
+⚽ Luck Arena
+Booking and payment platform
+
+🏭 AFERI
+Industrial quality management
+
+📊 Data & BI
+Power BI and industrial analytics
+
+────────────────────────────────────────
+
+GITHUB ACTIVITY
+[Stats] [Languages]
+
+────────────────────────────────────────
+
+LinkedIn • Portfolio • Contact

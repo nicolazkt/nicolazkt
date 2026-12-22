@@ -1,74 +1,34 @@
-<div align="center">
+# Nicolas Lima Almeida
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:a855f7&height=200&section=header&text=Nicolas%20Lima&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20•%20Data%20•%20Automation&descAlignY=58&descSize=18" />
+**Desenvolvimento full stack · Dados · Automação**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Desenvolvendo+soluções+para+problemas+reais.;Full+Stack+%E2%80%A2+Dados+%E2%80%A2+Automa%C3%A7%C3%A3o.;Sempre+aprendendo+e+construindo." alt="Typing SVG" />
+Trabalho com controle de qualidade em um laboratório de materiais de construção e curso Análise e Desenvolvimento de Sistemas na UniAteneu. Foi no laboratório que comecei a transformar tarefas do dia a dia em software.
 
-<br>
+Uma dessas tarefas é acompanhar quando cada lote precisa ser ensaiado. A partir da data de fabricação, automatizei a programação dos ensaios de 24 horas, 7 dias e 28 dias, com regras para evitar lançamentos duplicados e tratar retestes.
 
-<a href="https://github.com/nicolazkt">
-  <img src="https://img.shields.io/badge/GitHub-nicolazkt-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="LINKEDIN_AQUI">
-  <img src="https://img.shields.io/badge/LinkedIn-Perfil-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:SEU_EMAIL_AQUI">
-  <img src="https://img.shields.io/badge/Email-Contato-9333ea?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+## [Code Finance](https://github.com/nicolazkt/code-finance)
 
-</div>
+Queria acompanhar minhas finanças pelo celular sem alternar entre aplicativos de bancos diferentes. Desenvolvi uma aplicação open source que integra contas, cartões e investimentos via Open Finance.
 
----
+[![Telas do Code Finance com dados fictícios. Evolução dos investimentos, visão geral e conversa com o Nance AI.](https://raw.githubusercontent.com/nicolazkt/code-finance/main/docs/assets/hero-mobile-trio.png)](https://github.com/nicolazkt/code-finance)
 
-## Sobre mim
+Dois desafios que gostei de resolver foram evitar que uma compra e o pagamento da fatura entrassem duas vezes nas despesas e separar o rendimento da carteira dos aportes e resgates. Para calcular a rentabilidade, usei o método Modified Dietz.
 
-- Estudante e desenvolvedor focado em **software, dados e automação**
-- Interesse em **Full Stack, QA, BI e backend**
-- Gosto de construir soluções **úteis, simples e bem feitas**
+O **Nance AI** responde a perguntas sobre os dados financeiros em modo somente leitura. A demonstração local usa dados fictícios e respostas simuladas, sem exigir conexão bancária ou chave de IA.
 
----
+[Explorar o código](https://github.com/nicolazkt/code-finance) · [Rodar a demonstração](https://github.com/nicolazkt/code-finance#instalação-rápida-modo-demonstração) · [Conhecer a arquitetura](https://github.com/nicolazkt/code-finance#arquitetura)
 
-## Stack
+## Dados e automação na prática
 
-<div align="center">
+- **Controle de qualidade** — Uso Excel, Office Scripts e Power Automate para organizar lotes, acompanhar prazos e automatizar rotinas de ensaio.
+- **Planejamento de manutenção** — Desenvolvi uma solução em Excel e Power BI para acompanhar ordens de serviço, custos, disponibilidade de equipamentos e cumprimento do plano de manutenção.
+- **[CodeFable Aferi](https://github.com/nicolazkt/codefable-aferi)** — Estou documentando os requisitos de um sistema de gestão laboratorial para fabricantes de artefatos de concreto. O projeto está em fase de planejamento.
 
-<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,html,css,tailwind,postgres,python,git,github,vscode&theme=dark" />
+## Tecnologias que uso
 
-</div>
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=nicolazkt&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=a855f7&icon_color=a855f7&text_color=c4b5fd" />
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolazkt&layout=compact&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=a855f7&text_color=c4b5fd" />
-
-</div>
-
----
-
-## Atualmente
-
-- Construindo projetos pessoais
-- Aprendendo mais sobre desenvolvimento web, banco de dados e automação
-- Evoluindo em **Power BI**, **QA** e **aplicações Full Stack**
-
----
-
-## Contato
-
-- GitHub: [@nicolazkt](https://github.com/nicolazkt)
-- LinkedIn: [seu linkedin aqui](LINKEDIN_AQUI)
-
----
-
-<div align="center">
-
-✨ Obrigado por visitar meu perfil.
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:a855f7&height=120&section=footer" />
+| Área | Ferramentas |
+| --- | --- |
+| Aplicações web | TypeScript, React, Next.js, Node.js, Tailwind CSS |
+| Dados | PostgreSQL, Prisma, Python, Power BI, DAX |
+| Automação | Excel, Office Scripts, Power Automate |
+| Testes e integração contínua | Vitest, Playwright, GitHub Actions |

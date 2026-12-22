@@ -1,34 +1,40 @@
-# Nicolas Lima Almeida
+<a href="https://codefable.com.br/"><img src="./assets/nicolas-lima.svg" width="100%" alt="Nicolas Lima — Desenvolvedor full stack e cofundador da Code Fable"></a>
 
-**Desenvolvimento full stack · Dados · Automação**
+<p align="center">
+  <a href="https://codefable.com.br/"><b>Code Fable ↗</b></a>　 ·　 <a href="https://github.com/nicolazkt/code-finance">Code Finance</a>　 ·　 <a href="https://www.instagram.com/code.fable/">Instagram da Code Fable</a>
+</p>
 
-Trabalho com controle de qualidade em um laboratório de materiais de construção e curso Análise e Desenvolvimento de Sistemas na UniAteneu. Foi no laboratório que comecei a transformar tarefas do dia a dia em software.
+Na **[Code Fable](https://codefable.com.br/)**, desenvolvo sistemas sob medida para empresas. Participo das conversas com o cliente, desenho os fluxos de uso e trabalho na implementação, da interface ao banco de dados.
 
-Uma dessas tarefas é acompanhar quando cada lote precisa ser ensaiado. A partir da data de fabricação, automatizei a programação dos ensaios de 24 horas, 7 dias e 28 dias, com regras para evitar lançamentos duplicados e tratar retestes.
+Gosto especialmente da parte em que uma mesma informação precisa funcionar para pessoas diferentes. Uma reserva, por exemplo, é um horário disponível para o cliente, um compromisso para a equipe e um dado de ocupação para a gestão.
 
-## [Code Finance](https://github.com/nicolazkt/code-finance)
+## Projetos em destaque
 
-Queria acompanhar minhas finanças pelo celular sem alternar entre aplicativos de bancos diferentes. Desenvolvi uma aplicação open source que integra contas, cartões e investimentos via Open Finance.
+### [Luck Arena ↗](https://codefable.com.br/)　·　Sistema sob medida
 
-[![Telas do Code Finance com dados fictícios. Evolução dos investimentos, visão geral e conversa com o Nance AI.](https://raw.githubusercontent.com/nicolazkt/code-finance/main/docs/assets/hero-mobile-trio.png)](https://github.com/nicolazkt/code-finance)
+Na Code Fable, desenvolvemos uma plataforma para uma arena esportiva em Fortaleza. Reunimos o agendamento de quadras, os pedidos internos e os painéis de gestão em um só sistema. A equipe consegue acompanhar a operação do dia e consultar os mesmos dados para planejar os próximos horários.
 
-Dois desafios que gostei de resolver foram evitar que uma compra e o pagamento da fatura entrassem duas vezes nas despesas e separar o rendimento da carteira dos aportes e resgates. Para calcular a rentabilidade, usei o método Modified Dietz.
+`Next.js`　`TypeScript`　`Drizzle ORM`　`PostgreSQL`
 
-O **Nance AI** responde a perguntas sobre os dados financeiros em modo somente leitura. A demonstração local usa dados fictícios e respostas simuladas, sem exigir conexão bancária ou chave de IA.
+### [Code Finance ↗](https://github.com/nicolazkt/code-finance)　·　Open source
 
-[Explorar o código](https://github.com/nicolazkt/code-finance) · [Rodar a demonstração](https://github.com/nicolazkt/code-finance#instalação-rápida-modo-demonstração) · [Conhecer a arquitetura](https://github.com/nicolazkt/code-finance#arquitetura)
+Criei o Code Finance para acompanhar minhas finanças pelo celular. O app reúne contas, cartões e investimentos via Open Finance e permite consultar os dados em linguagem natural com o Nance AI.
 
-## Dados e automação na prática
+<a href="https://github.com/nicolazkt/code-finance"><img src="https://raw.githubusercontent.com/nicolazkt/code-finance/main/docs/assets/hero-mobile-trio.png" width="100%" alt="Demonstração com dados fictícios do Code Finance em três telas de celular. Evolução dos investimentos, visão geral e Nance AI."></a>
 
-- **Controle de qualidade** — Uso Excel, Office Scripts e Power Automate para organizar lotes, acompanhar prazos e automatizar rotinas de ensaio.
-- **Planejamento de manutenção** — Desenvolvi uma solução em Excel e Power BI para acompanhar ordens de serviço, custos, disponibilidade de equipamentos e cumprimento do plano de manutenção.
-- **[CodeFable Aferi](https://github.com/nicolazkt/codefable-aferi)** — Estou documentando os requisitos de um sistema de gestão laboratorial para fabricantes de artefatos de concreto. O projeto está em fase de planejamento.
+Uma das perguntas que guiou o desenvolvimento foi **quanto do crescimento da carteira veio dos rendimentos e quanto veio dos meus aportes?** Implementei o método Modified Dietz para considerar a data de cada movimentação no cálculo da rentabilidade.
 
-## Tecnologias que uso
+[Explorar o código](https://github.com/nicolazkt/code-finance)　·　[Rodar a demo com dados fictícios](https://github.com/nicolazkt/code-finance#instalação-rápida-modo-demonstração)　·　[Ver a arquitetura](https://github.com/nicolazkt/code-finance#arquitetura)
 
-| Área | Ferramentas |
-| --- | --- |
-| Aplicações web | TypeScript, React, Next.js, Node.js, Tailwind CSS |
-| Dados | PostgreSQL, Prisma, Python, Power BI, DAX |
-| Automação | Excel, Office Scripts, Power Automate |
-| Testes e integração contínua | Vitest, Playwright, GitHub Actions |
+## Dados e automação
+
+Minha experiência em qualidade industrial também influencia a forma como desenvolvo software. Trabalho com rastreabilidade, automação de rotinas e indicadores para apoiar decisões operacionais.
+
+- **Manutenção** — Desenvolvi uma solução em Excel e Power BI para acompanhar ordens de serviço, custos, disponibilidade de equipamentos e cumprimento do plano de manutenção.
+- **[CodeFable Aferi](https://github.com/nicolazkt/codefable-aferi)** — Projeto em planejamento para conectar inspeções, resultados de ensaios e emissão de laudos em um sistema de gestão da qualidade.
+
+## Ferramentas que uso
+
+**Desenvolvimento**　 TypeScript, React, Next.js, Node.js, Tailwind CSS  
+**Dados e automação**　 PostgreSQL, Prisma, Python, Power BI, DAX, Office Scripts, Power Automate  
+**Qualidade de software**　 Vitest, Playwright, GitHub Actions
